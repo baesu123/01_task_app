@@ -27,6 +27,7 @@ export default function TaskForm() {
         <input
           name="task"
           type="text"
+          value={taskData.task}
           onChange={handleChange}
           className="task_input"
           placeholder="Enter your task"
@@ -43,6 +44,7 @@ export default function TaskForm() {
           <div>
             <select
               onChange={handleChange}
+              value={taskData.status}
               name="status"
               className="task_status"
             >
