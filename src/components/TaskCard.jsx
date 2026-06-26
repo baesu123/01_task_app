@@ -10,7 +10,7 @@ export default function TaskCard({ title, tags }) {
       <div className="task_card_bottom_line">
         <div className="task_card_tags">
           {tags.map((tag, index) => (
-            <Tag tagName={tag} key={index} selected={true} />
+            <Tag tagName={tag} key={index} selected={true} disabled />
           ))}
         </div>
         <div className="task_delete">
