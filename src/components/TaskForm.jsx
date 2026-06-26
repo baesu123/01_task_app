@@ -9,6 +9,9 @@ export default function TaskForm() {
     status: "todo",
     tags: [],
   });
+  const checkTag = (tag) => {
+    return taskData.tags.some((item) => item === tag);
+  };
   //태그가 이미 있으면 삭제 없으면 추가
   const selectTag = (tag) => {
     if (taskData.tags.some((item) => item === tag)) {
@@ -49,10 +52,26 @@ export default function TaskForm() {
 
         <div className="task_form_bottom_line">
           <div>
-            <Tag tagName="HTML" selectTag={selectTag} />
-            <Tag tagName="CSS" selectTag={selectTag} />
-            <Tag tagName="JavaScript" selectTag={selectTag} />
-            <Tag tagName="React" selectTag={selectTag} />
+            <Tag
+              tagName="HTML"
+              selectTag={selectTag}
+              selected={checkTag("HTML")}
+            />
+            <Tag
+              tagName="CSS"
+              selectTag={selectTag}
+              selected={checkTag("CSS")}
+            />
+            <Tag
+              tagName="JavaScript"
+              selectTag={selectTag}
+              selected={checkTag("JavaScript")}
+            />
+            <Tag
+              tagName="React"
+              selectTag={selectTag}
+              selected={checkTag("React")}
+            />
           </div>
 
           <div>
