@@ -13,6 +13,12 @@
   margin-bottom: 15px;
 }
 
+.task_card_bottom_line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
 .task_delete {
   width: 35px;
   height: 35px;
@@ -25,7 +31,7 @@
 }
 
 .task_delete:hover {
-  background-color: #bd1010;
+  background-color: #e00707;
 }
 
 .delete_icon {
