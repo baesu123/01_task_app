@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import "./TaskForm.css";
 import Tag from "./Tag";
 
-export default function TaskForm() {
+export default function TaskForm({ setTasks }) {
   //할일을 객체로 관리(여러 입력)
   const [taskData, setTaskData] = useState({
     task: "",
@@ -37,6 +37,9 @@ export default function TaskForm() {
   const handleSubmit = (e) => {
     e.preventDefault(); // 이벤트중지
     console.log(taskData);
+    setTasks((prev) => {
+      return [...prev, taskData]; //새 task 추가
+    });
   };
   return (
     <header className="app_header">

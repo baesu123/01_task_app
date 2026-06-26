@@ -2,8 +2,8 @@ import "./Tag.css";
 
 export default function Tag({ tagName, selectTag, selected }) {
   const tagStyle = {
-    HTML: { backgroundColor: "#19e055" },
-    CSS: { backgroundColor: "#15d4c8" },
+    HTML: { backgroundColor: "#d45e0e" },
+    CSS: { backgroundColor: "#d415d4" },
     JavaScript: { backgroundColor: "#ffd12c" },
     React: { backgroundColor: "#4cdafc" },
     default: { backgroundColor: "#f9f9f9" },
