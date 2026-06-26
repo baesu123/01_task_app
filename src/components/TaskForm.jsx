@@ -40,6 +40,11 @@ export default function TaskForm({ setTasks }) {
     setTasks((prev) => {
       return [...prev, taskData]; //새 task 추가
     });
+    setTaskData({
+      task: "",
+      status: "todo",
+      tags: [],
+    });
   };
   return (
     <header className="app_header">
